@@ -7,60 +7,81 @@
 <meta name="description" content="Pooh’s portfolio. Explore Law101, a macOS task widget and a car rental redesign by Jetsadakorn Dutphayap, a software developer in Thailand.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&amp;display=swap">
 <style>
-*{box-sizing:border-box}
-body{margin:auto;width:min(1140px,90%);background:#faf9f6;color:#1e1d1a;font:17px/1.55 Outfit,Arial,sans-serif}
-header,nav,.actions,footer,.heading{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
-header,footer,.heading{justify-content:space-between}
-header{padding:24px 0;border-bottom:1px solid #d7d5ce}
-img{display:block;width:100%;height:auto}
-a{color:inherit;text-decoration:none;font-weight:500;display:inline-flex;align-items:center;min-height:44px}
-a:hover{color:#ae3905;text-decoration:underline;text-underline-offset:5px}
-a:focus-visible{outline:3px solid #bc450d;outline-offset:4px}
-h1,h2,h3,p{margin:0}
-h1,h2,h3{line-height:1.07;font-weight:500;letter-spacing:-.045em}
-h1{font-size:clamp(44px,6.6vw,84px);margin:16px 0 24px}
-h2{font-size:clamp(36px,4vw,54px)}
-h3{font-size:clamp(28px,3vw,40px);margin:10px 0 16px}
-p{color:#514f49;max-width:52ch}
-.role{color:#a53808;font-weight:500}
-.actions{gap:8px 24px;margin-top:20px}
-.actions a{text-decoration:underline;text-underline-offset:6px}
-.actions .primary{background:#22211f;color:white;padding:12px 22px;border-radius:8px;text-decoration:none}
-.primary:hover{background:#a53808}
-.hero,article,.bio{display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:5%}
-.hero{padding:72px 0}
-.hero img{border-radius:16px}
-.heading,.bio,footer{border-top:1px solid #cbc9c1;padding-top:36px}
-article{padding:40px 0 56px}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:32px}
-.pair article{display:block;border-top:1px solid #d7d5ce}
-.pair img{max-height:380px;object-fit:contain;background:#eeece6;border-radius:12px;margin-bottom:24px}
-.preview{background:#242320;color:white;border-radius:14px;padding:9%;display:grid;gap:24px;min-height:300px;align-content:center}
-.preview strong{font-size:clamp(25px,3vw,40px);line-height:1.35;font-weight:500}
-.preview span{color:#ffab78}
-.preview b{font-weight:500;background:#ff985c;color:#201b16;padding:12px 18px;border-radius:7px;justify-self:start}
-.preview:hover{color:white;text-decoration:none;background:#302d28}
-.bio{align-items:start;padding-bottom:64px}
-.bio p{margin-top:16px}
-dl{margin:0}
-dt{font-weight:600;font-size:20px}
-dd{margin:4px 0 20px;color:#514f49}
-footer{padding-bottom:40px}
-footer small{width:100%;color:#615e58}
-@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-@media(max-width:760px){
- body{font-size:16px}
- header{padding:12px 0;gap:8px}
- nav{gap:14px;font-size:15px}
- header img{max-width:74px}
- .hero,article,.pair,.bio{grid-template-columns:1fr;gap:28px}
- .hero,article{padding:36px 0}
- h1{font-size:min(13vw,70px)}
- .pair{gap:0}
- .preview{min-height:240px}
- .heading{gap:4px;padding-top:24px}
- footer nav{flex-wrap:wrap}
+/* Hallmark, theme: custom (Han.han), genre: editorial, redesign: full */
+/* Critique: the long introduction delayed the projects and the old feature no longer resembled Law101. */
+:root{
+ --ink:#20201e;--paper:#faf9f6;--muted:#51514c;--rule:#cbc9c1;--orange:#ff985c;
+ --link:#9d380b;--stage:#eae8e1;--night:#2c2c2c;--soft:#e2dfd9;
+ --face:Outfit,Arial,sans-serif;--thai:Thonburi,Tahoma,sans-serif
 }
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.55 var(--face)}
+header,.hero,section#project,.bio,footer{padding-inline:max(6%,calc((100% - 1160px)/2))}
+header,.hero,footer{background:var(--night);color:var(--paper)}
+header,nav,.actions,.heading,footer{display:flex;align-items:center;flex-wrap:wrap;gap:8px 28px}
+header,.heading,footer{justify-content:space-between}
+header{padding-block:20px;gap:8px}
+nav{font-size:16px}
+a{display:inline-flex;align-items:center;color:inherit;min-height:44px;text-underline-offset:6px;font-weight:500}
+nav a,header a{text-decoration:none}
+a:hover{color:var(--link);text-decoration:underline}
+header a:hover,.hero a:hover,footer a:hover{color:var(--orange)}
+a:active{opacity:.76}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+#project a:focus-visible{outline-color:var(--link)}
+img{display:block;width:100%;height:auto}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.05;letter-spacing:-.045em;font-weight:500;text-wrap:balance;overflow-wrap:break-word;min-width:0}
+h1{font-size:clamp(44px,7.2vw,94px)}
+h2{font-size:clamp(36px,4vw,56px)}
+h3{font-size:clamp(30px,3.2vw,44px)}
+p,dd{color:var(--muted);max-width:52ch}
+.hero,#project>article,.pair,.bio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5%;align-items:center}
+.hero{padding-block:48px 72px}
+.hero p{margin-top:24px;color:var(--soft);font-size:clamp(18px,1.6vw,22px);max-width:39ch}
+.hero img{border-radius:4px}
+.actions{margin-top:20px}
+.actions .primary{background:var(--orange);color:var(--ink);padding:12px 24px;border-radius:4px;text-decoration:none}
+.primary:hover{background:var(--paper)}
+#project{padding-block:52px 72px}
+.heading{padding-bottom:24px;border-bottom:2px solid var(--ink)}
+#project>article{padding-block:40px;border-bottom:1px solid var(--rule)}
+.role{margin:8px 0 16px;color:var(--link);font-size:16px}
+.preview{display:grid;grid-template-columns:minmax(0,1fr) 42%;gap:16px 0;align-content:center;background:var(--stage);padding:8%;min-height:268px;text-decoration:none;font-family:var(--thai)}
+.preview svg{width:100%;color:var(--link);grid-area:1/2/3/3}
+.preview strong{font-size:clamp(22px,2vw,28px);line-height:1.5}
+.preview b{background:var(--orange);color:var(--ink);border-radius:4px;justify-self:start;padding:8px 12px;font-size:15px}
+.preview:hover{color:var(--ink);text-decoration:none}
+.preview:hover b{background:var(--ink);color:var(--paper)}
+.pair{align-items:start;padding-top:40px}
+.pair img{height:clamp(332px,34vw,440px);object-fit:contain;background:var(--stage);padding:20px;margin-bottom:28px}
+.bio{background:var(--stage);padding-block:64px;align-items:start}
+.bio p{margin-top:20px}
+dl{margin:0}
+dt{font-size:20px;font-weight:600}
+dd{margin:4px 0 20px}
+footer{padding-block:52px 32px}
+footer nav a{text-decoration:underline}
+footer small{width:100%;margin-top:28px;color:var(--soft)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:800px){
+ header{padding-block:12px}
+ header img{max-width:72px}
+ nav{gap:12px;font-size:15px}
+ .hero,#project>article,.pair,.bio{grid-template-columns:minmax(0,1fr);gap:32px}
+ .hero{padding-block:28px 40px}
+ h1{font-size:min(13.5vw,80px)}
+ #project,.bio,footer{padding-block:36px}
+ .heading{gap:4px;padding-bottom:16px}
+ #project>article{padding-block:28px}
+ .preview{min-height:204px;grid-template-columns:minmax(0,1fr) 33%;padding:6%}
+ .pair{padding-top:28px}
+ .pair img{margin-bottom:20px}
+ .actions{gap:4px 20px;font-size:16px}
+}
+@media(max-width:350px){header nav{gap:8px;font-size:14px}.preview svg{display:none}.preview{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body id="home">
@@ -71,38 +92,41 @@ footer small{width:100%;color:#615e58}
 <main>
 <section class="hero">
 <div>
-<p class="role">Software Developer · UX/UI Design</p>
 <h1>Jetsadakorn<br>Dutphayap</h1>
-<p>Hi, I’m Pooh. I build tools for everyday tasks, from finding a section of Thai law to checking off a task without leaving the app you’re in.</p>
-<div class="actions"><a class="primary" href="#project">View projects ↓</a><a href="https://github.com/Jetsadakorn192-7">GitHub ↗</a></div>
+<p>I’m Pooh, a software developer with a background in UX/UI design.</p>
+<div class="actions"><a class="primary" href="#project">View projects</a><a href="https://github.com/Jetsadakorn192-7">GitHub</a></div>
 </div>
 <img src="./Image/Me.png" width="700" height="406" alt="Jetsadakorn Dutphayap">
 </section>
 <section id="project">
-<div class="heading"><h2>Selected projects</h2><a href="mailto:jetsadakorndutphayap@gmail.com">Email me ↗</a></div>
+<div class="heading"><h2>Selected projects</h2><a href="mailto:jetsadakorndutphayap@gmail.com">Email me</a></div>
 <article>
 <div>
-<p class="role">Web app · HTML, CSS, JavaScript</p>
 <h3>Law101</h3>
+<p class="role">Web app built with HTML, CSS and JavaScript</p>
 <p>While studying for a police exam, I wanted to look up a section across several Thai laws. I built a search that jumps to the relevant summary, with flashcards for review and links to the original PDFs.</p>
-<div class="actions"><a href="https://jetsadakorn192-7.github.io/Law101/">Open Law101 ↗</a><a href="https://github.com/Jetsadakorn192-7/Law101">Source code ↗</a></div>
+<div class="actions"><a href="https://jetsadakorn192-7.github.io/Law101/">Open Law101</a><a href="https://github.com/Jetsadakorn192-7/Law101">Source code</a></div>
 </div>
-<a class="preview" lang="th" href="https://jetsadakorn192-7.github.io/Law101/"><span>Law101　 /　 บัตรคำทบทวนกฎหมาย</span><strong>จำมาตราได้แค่ไหน?</strong><b>เปิดคลังกฎหมาย ↗</b></a>
+<a class="preview" lang="th" href="https://jetsadakorn192-7.github.io/Law101/"><svg viewBox="0 0 400 240" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+<circle cx="207" cy="150" r="132" opacity=".28"/><circle cx="207" cy="150" r="119" opacity=".18"/>
+<path d="M40 222H374M55 222v-9h302v9M67 213v-9h277v9M77 204v-8h257v8M65 95h282v10H65zM54 95L206 25 358 95zM88 86l118-51 118 51z"/>
+<defs><g id="pillar"><path d="M0 106h32v6H0zM4 112h24v6H4zM6 118l-2 69h24l-2-69M0 188h32v8H0zM12 121v63m8-63v63"/></g></defs>
+<use href="#pillar" x="83"/><use href="#pillar" x="126"/><use href="#pillar" x="190"/><use href="#pillar" x="254"/><use href="#pillar" x="297"/><path d="M206 51v29m-10 0h20m-30-19h40m-33 0-7 12h14l-7-12m26 0-7 12h14l-7-12"/></svg><strong>จำมาตราได้แค่ไหน?</strong><b>เปิดคลังกฎหมาย</b></a>
 </article>
 <div class="pair">
 <article>
 <img src="./Image/Todo-widget.png" width="422" height="662" loading="lazy" alt="Todo Widget interface with task filters and status controls">
-<p class="role">macOS · Development and interface design</p>
 <h3>Todo Widget</h3>
-<p>I used AI to build an early version of a floating task list. I then redesigned the interface in Figma so you can change a task’s status in one click and filter the list by tab.</p>
-<div class="actions"><a href="https://github.com/Jetsadakorn192-7/ToDoList-Widget">Source code (v1.1.3) ↗</a><a href="https://www.figma.com/proto/4XZfHcKiGM4JE0I8Na9X6e/ToDoList-Wedget?page-id=0%3A1&amp;node-id=41-4&amp;viewport=214%2C190%2C1.57&amp;t=nj58Z2jxw6AhDki7-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=41%3A4">Design prototype ↗</a></div>
+<p class="role">Development and interface design for macOS</p>
+<p>I used AI to build a floating task list so I could check off tasks without switching apps. I then redesigned the interface in Figma so you can change a task’s status in one click and filter the list by tab.</p>
+<div class="actions"><a href="https://github.com/Jetsadakorn192-7/ToDoList-Widget">Source code (v1.1.3)</a><a href="https://www.figma.com/proto/4XZfHcKiGM4JE0I8Na9X6e/ToDoList-Wedget?page-id=0%3A1&amp;node-id=41-4&amp;viewport=214%2C190%2C1.57&amp;t=nj58Z2jxw6AhDki7-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=41%3A4">Design prototype</a></div>
 </article>
 <article>
 <img src="./Image/Angelcarrent.png" width="422" height="662" loading="lazy" alt="Angel Car Rent booking interface">
-<p class="role">UX/UI · Usability testing and prototyping</p>
 <h3>Angel Car Rent</h3>
+<p class="role">UX/UI research and prototyping</p>
 <p>In usability tests, renters struggled to work out the total price and what came next. I redesigned the booking flow to show costs up front and make each step clearer.</p>
-<div class="actions"><a href="https://www.figma.com/board/mvqGZL8jQVx2YKLnxuOTGg/Case-Study?node-id=0-1&amp;t=oA9jNt2NXhBVlZSS-1">Case study ↗</a><a href="https://www.figma.com/proto/7fkRnJ8SFdeXWM1xg2JLRX/Angel-Car-Rent_v_2?page-id=1%3A2&amp;node-id=551-3438&amp;viewport=311%2C-5673%2C1.03&amp;t=gnPtk2gaYwEGCNee-1&amp;scaling=scale-down&amp;content-scaling=fixed">Booking prototype ↗</a></div>
+<div class="actions"><a href="https://www.figma.com/board/mvqGZL8jQVx2YKLnxuOTGg/Case-Study?node-id=0-1&amp;t=oA9jNt2NXhBVlZSS-1">Case study</a><a href="https://www.figma.com/proto/7fkRnJ8SFdeXWM1xg2JLRX/Angel-Car-Rent_v_2?page-id=1%3A2&amp;node-id=551-3438&amp;viewport=311%2C-5673%2C1.03&amp;t=gnPtk2gaYwEGCNee-1&amp;scaling=scale-down&amp;content-scaling=fixed">Booking prototype</a></div>
 </article>
 </div>
 </section>
@@ -113,15 +137,15 @@ footer small{width:100%;color:#615e58}
 <p><strong>Design</strong><br>User interviews, wireframes, Figma prototypes and usability testing</p></div>
 <dl>
 <dt>UX/UI design for enterprise software</dt><dd>Designed ERP screens for a state enterprise.</dd>
-<dt>UX/UI design intern</dt><dd>Digit Technology · April–June 2025<br>Created wireframes and interactive prototypes for web interfaces in Figma.</dd>
+<dt>UX/UI design intern</dt><dd>Digit Technology, April to June 2025<br>Created wireframes and interactive prototypes for web interfaces in Figma.</dd>
 <dt>Teaching assistant</dt><dd>Khon Kaen University<br>Operating Systems and System Calls Programming, and Elements of Mobile Application.</dd>
-<dt>BSc in Computer Science</dt><dd>College of Computing, Khon Kaen University · 2022–2026</dd>
+<dt>BSc in Computer Science</dt><dd>College of Computing, Khon Kaen University, 2022 to 2026</dd>
 </dl>
 </section>
 </main>
 <footer id="contact">
 <h2>Get in touch</h2>
-<nav aria-label="Contact"><a href="mailto:jetsadakorndutphayap@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/jetsadakorn-dutphayap">LinkedIn ↗</a><a href="https://github.com/Jetsadakorn192-7">GitHub ↗</a><a href="tel:+66639921560">Phone ↗</a></nav>
+<nav aria-label="Contact"><a href="mailto:jetsadakorndutphayap@gmail.com">Email</a><a href="https://www.linkedin.com/in/jetsadakorn-dutphayap">LinkedIn</a><a href="https://github.com/Jetsadakorn192-7">GitHub</a><a href="tel:+66639921560">Phone</a></nav>
 <small>© 2026 Han.han Design</small>
 </footer>
 </body>
