@@ -1,265 +1,128 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jetsadakorn_Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="./style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jetsadakorn Dutphayap | Software Developer & UX/UI</title>
+<meta name="description" content="Pooh’s portfolio. Explore Law101, a macOS task widget and a car rental redesign by Jetsadakorn Dutphayap, a software developer in Thailand.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&amp;display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;width:min(1140px,90%);background:#faf9f6;color:#1e1d1a;font:17px/1.55 Outfit,Arial,sans-serif}
+header,nav,.actions,footer,.heading{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+header,footer,.heading{justify-content:space-between}
+header{padding:24px 0;border-bottom:1px solid #d7d5ce}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-decoration:none;font-weight:500;display:inline-flex;align-items:center;min-height:44px}
+a:hover{color:#ae3905;text-decoration:underline;text-underline-offset:5px}
+a:focus-visible{outline:3px solid #bc450d;outline-offset:4px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.07;font-weight:500;letter-spacing:-.045em}
+h1{font-size:clamp(44px,6.6vw,84px);margin:16px 0 24px}
+h2{font-size:clamp(36px,4vw,54px)}
+h3{font-size:clamp(28px,3vw,40px);margin:10px 0 16px}
+p{color:#514f49;max-width:52ch}
+.role{color:#a53808;font-weight:500}
+.actions{gap:8px 24px;margin-top:20px}
+.actions a{text-decoration:underline;text-underline-offset:6px}
+.actions .primary{background:#22211f;color:white;padding:12px 22px;border-radius:8px;text-decoration:none}
+.primary:hover{background:#a53808}
+.hero,article,.bio{display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:5%}
+.hero{padding:72px 0}
+.hero img{border-radius:16px}
+.heading,.bio,footer{border-top:1px solid #cbc9c1;padding-top:36px}
+article{padding:40px 0 56px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.pair article{display:block;border-top:1px solid #d7d5ce}
+.pair img{max-height:380px;object-fit:contain;background:#eeece6;border-radius:12px;margin-bottom:24px}
+.preview{background:#242320;color:white;border-radius:14px;padding:9%;display:grid;gap:24px;min-height:300px;align-content:center}
+.preview strong{font-size:clamp(25px,3vw,40px);line-height:1.35;font-weight:500}
+.preview span{color:#ffab78}
+.preview b{font-weight:500;background:#ff985c;color:#201b16;padding:12px 18px;border-radius:7px;justify-self:start}
+.preview:hover{color:white;text-decoration:none;background:#302d28}
+.bio{align-items:start;padding-bottom:64px}
+.bio p{margin-top:16px}
+dl{margin:0}
+dt{font-weight:600;font-size:20px}
+dd{margin:4px 0 20px;color:#514f49}
+footer{padding-bottom:40px}
+footer small{width:100%;color:#615e58}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(max-width:760px){
+ body{font-size:16px}
+ header{padding:12px 0;gap:8px}
+ nav{gap:14px;font-size:15px}
+ header img{max-width:74px}
+ .hero,article,.pair,.bio{grid-template-columns:1fr;gap:28px}
+ .hero,article{padding:36px 0}
+ h1{font-size:min(13vw,70px)}
+ .pair{gap:0}
+ .preview{min-height:240px}
+ .heading{gap:4px;padding-top:24px}
+ footer nav{flex-wrap:wrap}
+}
+</style>
 </head>
-
-<body>
-  <div id="app">
-    <!-- Header -->
-    <header class="header">
-      <div class="logo">
-        <img src="./Image/LOGO.png" alt="LOGO">
-      </div>
-      <nav class="nav">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#project">Project</a>
-        <a href="#contact">Contact</a>
-        <a href="mailto:jetsadakorndutphayap@gmail.com" class="btn-mail">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M4 7.00005L10.2 11.65C11.2667 12.45 12.7333 12.45 13.8 11.65L20 7" stroke="currentColor"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-            <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" />
-          </svg>
-          Mail
-        </a>
-      </nav>
-    </header>
-
-    <!-- Main Content -->
-    <main class="main-content">
-      <!-- Hero Section -->
-      <section id="home" class="hero">
-        <div class="hero-text">
-          <h1>Jetsadakorn<br />Dutphayap</h1>
-          <p>Hello! I'm Jetsadakorn Dutphyap,<br />but you can call me Pooh.</p>
-        </div>
-        <div class="hero-image">
-          <div class="placeholder-image"><img src="./Image/Me.png" alt=""> </div>
-        </div>
-      </section>
-
-      <!-- About/Vision Section & Skills -->
-      <div class="two-column-section" id="about">
-        <!-- Vision -->
-        <section class="vision-card">
-          <h2>Vision</h2>
-          <p>I believe UX/UI design is about creating meaningful experiences that solve real problems. I am committed to
-            continuous growth, improving my skills through hands-on practice and real projects. My goal is to become a
-            designer who combines creativity, strategy, and empathy to create value for both users and businesses.</p>
-        </section>
-
-        <!-- Skills -->
-        <section class="skills-section">
-          <h2 class="section-title text-orange">Skills</h2>
-
-          <div class="skill-card">
-            <h3>Research & Discovery</h3>
-            <p>User Interviews, Usability Testing, Competitive Analysis, Heuristic Evaluation, Affinity Mapping,
-              Personas, Empathy Mapping</p>
-          </div>
-
-          <div class="skill-card">
-            <h3>Information Architecture</h3>
-            <p>User Flows, Sitemap, Card Sorting, Task Analysis, Content Hierarchy</p>
-          </div>
-
-          <div class="skill-card">
-            <h3>Design & Prototyping</h3>
-            <p>Wireframing, High-Fidelity Mockups, Interactive Prototyping, Responsive Design, Micro-interactions,
-              Annotation</p>
-          </div>
-
-          <div class="skill-card">
-            <h3>Visual & UI</h3>
-            <p>Typography, Color Theory, Grid Systems, Icon Design, Design Tokens, Accessibility (WCAG)</p>
-          </div>
-
-          <div class="skill-card">
-            <h3>Tools</h3>
-            <p>Figma, FigJam, Zeplin, Notion</p>
-          </div>
-        </section>
-      </div>
-
-      <!-- Experience Section -->
-      <section class="experience-section">
-        <h2 class="section-title text-orange text-center text-large">Experience</h2>
-
-        <div class="experience-item">
-          <h3 class="text-orange">Education</h3>
-          <p>Bachelor of Science - Computer Science / College of Computing, Khon Kaen University - 2022 - 2026</p>
-        </div>
-
-        <div class="experience-item">
-          <h3 class="text-orange">Teaching Assistant</h3>
-          <p class="subtitle">College of Computing, Khon Kaen University</p>
-          <ul class="experience-list">
-            <li>Operating Systems and System Calls Programming - Academic Year 1/2566</li>
-            <li>Elements of Mobile Application - Academic Year 2/2565</li>
-          </ul>
-          <p>Developed the ability to understand system constraints and technical feasibility, enhancing collaboration
-            between design and development teams. Gained deeper insight into how system architecture impacts user
-            experience and performance.</p>
-        </div>
-
-        <div class="experience-item">
-          <h3 class="text-orange">UX/UI Design Intern</h3>
-          <p class="subtitle">Digit Technology - April 2025 - June 2025</p>
-          <p>Created wireframes and interactive prototypes using Figma for web-based platforms. Collaborated with
-            developers to refine responsive layouts and improve user flows. Applied user-centered design principles to
-            simplify complex user journeys and iterated designs based on stakeholder feedback sessions.</p>
-        </div>
-      </section>
-
-      <!-- Projects Section -->
-      <section id="project" class="projects-section">
-        <h2 class="section-title text-orange text-center text-large">Projects</h2>
-
-        <div class="project-card">
-          <div class="project-image">
-            <div class="placeholder-image">
-              <img src="./Image/Angelcarrent.png" alt="">
-            </div>
-          </div>
-          <div class="project-info">
-            <h3 class="text-orange">UX/UI Redesign Project – Car Rental Website</h3>
-            <p><strong>Car Rental Website</strong> is a self-initiated project focused on simplifying the online rental experience through user-centered design. The process began with user flows and paper wireframes to map out the end-to-end rental journey, then progressed through lo-fi and mid-fi wireframes with an emphasis on two key pain points identified during usability testing unclear pricing and ambiguous rental steps.
-              <br><br>
-            Design decisions were driven by making costs visible upfront and breaking the booking flow into steps that felt intuitive and predictable. Each iteration was validated against usability findings to ensure improvements were grounded in real user behavior rather than assumption.
-            <br><br>
-            Deliverables: paper wireframes, lo-fi wireframes, mid-fi wireframes and hi-fi wireframes.</p>
-            <div class="project-actions">
-              <a class="btn-more"
-                href="https://www.figma.com/board/mvqGZL8jQVx2YKLnxuOTGg/Case-Study?node-id=0-1&t=oA9jNt2NXhBVlZSS-1">
-                Case Study
-              </a>
-              <a class="btn-more"
-                href="https://www.figma.com/proto/7fkRnJ8SFdeXWM1xg2JLRX/Angel-Car-Rent_v_2?page-id=1%3A2&node-id=551-3438&viewport=311%2C-5673%2C1.03&t=gnPtk2gaYwEGCNee-1&scaling=scale-down&content-scaling=fixed">
-                Prototype
-              </a>
-            </div>
-          </div>
-        </div>
-        <div class="project-card">
-          <div class="project-image">
-            <div class="placeholder-image">
-              <img src="./Image/Todo-widget.png" alt="">
-            </div>
-          </div>
-          <div class="project-info">
-            <h3 class="text-orange">Todo-everyday Widget</h3>
-            <p><strong>Todo Widget</strong> is a floating desktop productivity app for macOS, built through a vibe coding workflow guiding AI to generate the initial codebase, then redesign…Todo Widget is a floating desktop productivity app for macOS, built through a vibe coding workflow guiding AI to generate the initial codebase, then redesigning the UI from scratch to improve usability, visual clarity, and workflow structure.
-              <br>
-            <br>
-            The source code reflects v1.1.3, an early working build. The final design is available via the prototype above.
-            <br>
-            <br>
-            The design focused on reducing friction at every step: a floating window that stays visible without switching apps, inline status cycling with a single click, and a tab-based filter system that keeps the interface clean. Priority and status badges use distinct color systems to remain scannable at a glance. The window is intentionally minimal  no sidebars or heavy toolbars  so it stays out of the way while remaining useful.</p>
-            <div class="project-actions">
-              <a class="btn-more"
-                href="https://github.com/Jetsadakorn192-7/ToDoList-Widget">
-                Source Code
-              </a>
-              <a class="btn-more"
-                href="https://www.figma.com/proto/4XZfHcKiGM4JE0I8Na9X6e/ToDoList-Wedget?page-id=0%3A1&node-id=41-4&viewport=214%2C190%2C1.57&t=nj58Z2jxw6AhDki7-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=41%3A4">
-                Prototype
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Contact Section -->
-      <section id="contact" class="contact-section">
-        <h2 class="section-title text-orange text-center huge-title">Contact Me</h2>
-
-        <div class="contact-container">
-          <div class="contact-info">
-            <p>UX/UI & Product Designer</p>
-            <p>Available for work . Thailand . 2026</p>
-            <p class="mt-4">"Let's create something people actually love to use."</p>
-
-
-          </div>
-
-          <div class="contact-form-card">
-            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
-              <h3 class="text-orange">Name (required)</h3>
-
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="first-name">First Name</label>
-                  <input type="text" id="first-name" required />
-                </div>
-                <div class="form-group">
-                  <label for="last-name">Last Name</label>
-                  <input type="text" id="last-name" required />
-                </div>
-              </div>
-
-              <div class="form-group mt-3">
-                <label for="email">Email (required)</label>
-                <input type="email" id="email" required />
-              </div>
-
-              <div class="form-group mt-3">
-                <label for="project-description">Project description</label>
-                <textarea id="project-description" rows="1"></textarea>
-              </div>
-
-              <button type="submit" class="btn-submit mt-4">Submit</button>
-            </form>
-          </div>
-          <div class="social-links mt-4">
-            <a href="mailto:jetsadakorndutphayap@gmail.com" class="btn-social">Email <svg width="16" height="16"
-                viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M4 7.00005L10.2 11.65C11.2667 12.45 12.7333 12.45 13.8 11.65L20 7" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" />
-              </svg></a>
-            <a href="https://www.linkedin.com/in/jetsadakorn-dutphayap" class="btn-social">LinkedIn <svg width="16"
-                height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M16 8A6 6 0 0 1 22 14V21H18V14A2 2 0 0 0 14 14V21H10V14A6 6 0 0 1 16 8Z" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                <rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round" />
-                <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round" />
-              </svg></a>
-            <a href="tel:+66639921560" class="btn-social">Phone <svg width="16" height="16" viewBox="0 0 24 24"
-                fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M22 16.92V19.92C22.0032 20.1986 21.9446 20.4743 21.8285 20.7254C21.7125 20.9765 21.5422 21.1963 21.3313 21.3675C21.1205 21.5388 20.875 21.6568 20.6145 21.7118C20.354 21.7668 20.086 21.7573 19.83 21.685C16.634 20.6444 13.6811 18.9482 11.2 16.7C8.86877 14.545 7.03961 11.8344 5.86 8.78996C5.78652 8.53676 5.77665 8.27181 5.83134 8.01372C5.88603 7.75562 6.00392 7.51084 6.17511 7.30066C6.3463 7.09048 6.56589 6.92025 6.8166 6.80415C7.06731 6.68805 7.34293 6.62956 7.62 6.63296H10.62C11.085 6.62886 11.535 6.79155 11.89 7.09296C12.245 7.39436 12.4828 7.81541 12.56 8.27996C12.6866 9.24595 12.9238 10.1916 13.26 11.08C13.3944 11.4328 13.4093 11.8224 13.3015 12.1843C13.1936 12.5463 12.9693 12.8587 12.67 13.08L11.4 14.35C12.8258 16.8524 14.8476 18.8742 17.35 20.3L18.62 19.03C18.8613 18.7307 19.1737 18.5064 19.5357 18.3985C19.8976 18.2907 20.2872 18.3056 20.64 18.44C21.5284 18.7762 22.4741 19.0134 23.44 19.14C23.9095 19.2192 24.3353 19.4627 24.6393 19.8255C24.9433 20.1882 25.0991 20.6444 25.08 21.11V16.92Z"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-              </svg></a>
-            <a href="https://github.com/Jetsadakorn192-7" class="btn-social">Github <svg width="16" height="16"
-                viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M9 19C4 20.5 4 16.5 2 16M16 22V18.13C16.0375 17.6532 15.9731 17.1738 15.811 16.724C15.6489 16.2741 15.3929 15.8643 15.06 15.52C18.2 15.17 21.5 13.98 21.5 8.52C21.4997 7.12384 20.9627 5.7812 20 4.77C20.4559 3.54851 20.4236 2.19835 19.91 1C19.91 1 18.73 0.65 16 2.48C13.708 1.85882 11.292 1.85882 9 2.48C6.27 0.65 5.09 1 5.09 1C4.57638 2.19835 4.54414 3.54851 5 4.77C4.0373 5.7812 3.50026 7.12384 3.5 8.52C3.5 13.97 6.8 15.16 9.94 15.55C9.611 15.89 9.35725 16.2954 9.19529 16.7417C9.03334 17.188 8.96677 17.6648 9 18.14V22"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-              </svg></a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <p>© 2026 Han.han Design. All rights reserved</p>
-    </footer>
-  </div>
-  <script type="module" src="./main.js"></script>
+<body id="home">
+<header>
+<a href="#home" aria-label="Home"><img src="./Image/LOGO.png" alt="" style="width:96px"></a>
+<nav aria-label="Main"><a href="#project">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero">
+<div>
+<p class="role">Software Developer · UX/UI Design</p>
+<h1>Jetsadakorn<br>Dutphayap</h1>
+<p>Hi, I’m Pooh. I build tools for everyday tasks, from finding a section of Thai law to checking off a task without leaving the app you’re in.</p>
+<div class="actions"><a class="primary" href="#project">View projects ↓</a><a href="https://github.com/Jetsadakorn192-7">GitHub ↗</a></div>
+</div>
+<img src="./Image/Me.png" width="700" height="406" alt="Jetsadakorn Dutphayap">
+</section>
+<section id="project">
+<div class="heading"><h2>Selected projects</h2><a href="mailto:jetsadakorndutphayap@gmail.com">Email me ↗</a></div>
+<article>
+<div>
+<p class="role">Web app · HTML, CSS, JavaScript</p>
+<h3>Law101</h3>
+<p>While studying for a police exam, I wanted to look up a section across several Thai laws. I built a search that jumps to the relevant summary, with flashcards for review and links to the original PDFs.</p>
+<div class="actions"><a href="https://jetsadakorn192-7.github.io/Law101/">Open Law101 ↗</a><a href="https://github.com/Jetsadakorn192-7/Law101">Source code ↗</a></div>
+</div>
+<a class="preview" lang="th" href="https://jetsadakorn192-7.github.io/Law101/"><span>Law101　 /　 บัตรคำทบทวนกฎหมาย</span><strong>จำมาตราได้แค่ไหน?</strong><b>เปิดคลังกฎหมาย ↗</b></a>
+</article>
+<div class="pair">
+<article>
+<img src="./Image/Todo-widget.png" width="422" height="662" loading="lazy" alt="Todo Widget interface with task filters and status controls">
+<p class="role">macOS · Development and interface design</p>
+<h3>Todo Widget</h3>
+<p>I used AI to build an early version of a floating task list. I then redesigned the interface in Figma so you can change a task’s status in one click and filter the list by tab.</p>
+<div class="actions"><a href="https://github.com/Jetsadakorn192-7/ToDoList-Widget">Source code (v1.1.3) ↗</a><a href="https://www.figma.com/proto/4XZfHcKiGM4JE0I8Na9X6e/ToDoList-Wedget?page-id=0%3A1&amp;node-id=41-4&amp;viewport=214%2C190%2C1.57&amp;t=nj58Z2jxw6AhDki7-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=41%3A4">Design prototype ↗</a></div>
+</article>
+<article>
+<img src="./Image/Angelcarrent.png" width="422" height="662" loading="lazy" alt="Angel Car Rent booking interface">
+<p class="role">UX/UI · Usability testing and prototyping</p>
+<h3>Angel Car Rent</h3>
+<p>In usability tests, renters struggled to work out the total price and what came next. I redesigned the booking flow to show costs up front and make each step clearer.</p>
+<div class="actions"><a href="https://www.figma.com/board/mvqGZL8jQVx2YKLnxuOTGg/Case-Study?node-id=0-1&amp;t=oA9jNt2NXhBVlZSS-1">Case study ↗</a><a href="https://www.figma.com/proto/7fkRnJ8SFdeXWM1xg2JLRX/Angel-Car-Rent_v_2?page-id=1%3A2&amp;node-id=551-3438&amp;viewport=311%2C-5673%2C1.03&amp;t=gnPtk2gaYwEGCNee-1&amp;scaling=scale-down&amp;content-scaling=fixed">Booking prototype ↗</a></div>
+</article>
+</div>
+</section>
+<section class="bio" id="about">
+<div><h2>About me</h2>
+<p>I’m a computer science graduate based in Thailand. My UX/UI background shapes how I write software. I start by mapping the steps someone takes, then build and test the interface around that task.</p>
+<p><strong>Development</strong><br>HTML, CSS, JavaScript, Git and GitHub Pages</p>
+<p><strong>Design</strong><br>User interviews, wireframes, Figma prototypes and usability testing</p></div>
+<dl>
+<dt>UX/UI design for enterprise software</dt><dd>Designed ERP screens for a state enterprise.</dd>
+<dt>UX/UI design intern</dt><dd>Digit Technology · April–June 2025<br>Created wireframes and interactive prototypes for web interfaces in Figma.</dd>
+<dt>Teaching assistant</dt><dd>Khon Kaen University<br>Operating Systems and System Calls Programming, and Elements of Mobile Application.</dd>
+<dt>BSc in Computer Science</dt><dd>College of Computing, Khon Kaen University · 2022–2026</dd>
+</dl>
+</section>
+</main>
+<footer id="contact">
+<h2>Get in touch</h2>
+<nav aria-label="Contact"><a href="mailto:jetsadakorndutphayap@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/jetsadakorn-dutphayap">LinkedIn ↗</a><a href="https://github.com/Jetsadakorn192-7">GitHub ↗</a><a href="tel:+66639921560">Phone ↗</a></nav>
+<small>© 2026 Han.han Design</small>
+</footer>
 </body>
-
 </html>
